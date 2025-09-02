@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/Tic-Tac-Toe-Game/static/css/main.cdf621d8.css",
+    "main.js": "/Tic-Tac-Toe-Game/static/js/main.f87b57bb.js",
+    "static/js/453.5e6f9124.chunk.js": "/Tic-Tac-Toe-Game/static/js/453.5e6f9124.chunk.js",
+    "index.html": "/Tic-Tac-Toe-Game/index.html",
+    "main.cdf621d8.css.map": "/Tic-Tac-Toe-Game/static/css/main.cdf621d8.css.map",
+    "main.f87b57bb.js.map": "/Tic-Tac-Toe-Game/static/js/main.f87b57bb.js.map",
+    "453.5e6f9124.chunk.js.map": "/Tic-Tac-Toe-Game/static/js/453.5e6f9124.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.cdf621d8.css",
+    "static/js/main.f87b57bb.js"
+  ]
+}
